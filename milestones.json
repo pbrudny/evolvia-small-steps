@@ -1,0 +1,22 @@
+[
+  {
+    "id": "explorer",
+    "name": "Find 4 toys",
+    "minSeconds": 5
+  },
+  {
+    "id": "stand",
+    "name": "Learn to stand",
+    "minSeconds": 9
+  },
+  {
+    "id": "first-steps",
+    "name": "Take your first steps",
+    "minSeconds": 17
+  },
+  {
+    "id": "garden",
+    "name": "Reach the garden door",
+    "minSeconds": 20
+  }
+]
